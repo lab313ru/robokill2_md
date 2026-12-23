@@ -1,0 +1,24 @@
+# PCM4 plays signed 16 kHz mono from aligned ROM addresses
+BIN pcm_score "pcm/score.pcm" 256 256
+BIN pcm_shot "pcm/shot.pcm" 256 256
+BIN pcm_blast "pcm/blast.pcm" 256 256
+BIN pcm_pickup "pcm/pickup.pcm" 256 256
+BIN pcm_level "pcm/level.pcm" 256 256
+BIN pcm_hurt "pcm/hurt.pcm" 256 256
+BIN pcm_impact "pcm/impact.pcm" 256 256
+BIN pcm_drone "pcm/drone.pcm" 256 256
+BIN pcm_die_small "pcm/die_small.pcm" 256 256
+BIN pcm_die_medium "pcm/die_medium.pcm" 256 256
+BIN pcm_die_big "pcm/die_big.pcm" 256 256
+BIN pcm_die_nest "pcm/die_nest.pcm" 256 256
+BIN pcm_die_trooper "pcm/die_trooper.pcm" 256 256
+BIN pcm_panel "pcm/panel.pcm" 256 256
+BIN pcm_barrel_fall "pcm/barrel_fall.pcm" 256 256
+BIN pcm_door "pcm/door.pcm" 256 256
+BIN pcm_trap "pcm/trap.pcm" 256 256
+BIN pcm_wall0 "pcm/wall0.pcm" 256 256
+BIN pcm_wall1 "pcm/wall1.pcm" 256 256
+BIN pcm_wall2 "pcm/wall2.pcm" 256 256
+BIN pcm_close "pcm/close.pcm" 256 256
+BIN pcm_portal "pcm/portal.pcm" 256 256
+BIN pcm_hatch "pcm/hatch.pcm" 256 256
