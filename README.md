@@ -6,6 +6,18 @@ The repository includes converted Mega Drive graphics, PCM samples, room data an
 
 [Controls and gameplay](genesis/README.md) · [Asset extraction and conversion](ASSETS.md) · [Performance measurements](genesis/preview/crowded-rooms.md)
 
+## Screenshots
+
+| Title screen | Docking bay |
+|:---:|:---:|
+| ![RoboKill 2 title screen with New Game selected](images/robokill2_md001.png) | ![Mech collecting coins beside the shop](images/robokill2_md003.png) |
+| **Blaster fire** | **Close combat** |
+| ![Twin blasters firing down a corridor between pits](images/robokill2_md007.png) | ![Mech fighting enemies around open pits and a barrel](images/robokill2_md009.png) |
+| **Sector map** | **Inventory** |
+| ![Zone 1 map showing locked rooms and warp pads](images/robokill2_md004.png) | ![Two level 1 blasters equipped in the inventory](images/robokill2_md005.png) |
+| **Equipment shop** | **Controls** |
+| ![Equipment shop with a shield repair selected](images/robokill2_md006.png) | ![First of six controller layouts showing the A, B and C bindings](images/robokill2_md010.png) |
+
 ## Build the cartridge
 
 Run the commands below from the repository root. Use a project directory and an SDK directory without spaces. Set `GDK` to the SDK root containing `makefile.gen`, `bin/rescomp.jar`, `inc/genesis.h` and `lib/libmd.a`. You can also pass `--sdk PATH` directly to `genesis/build.py`.
